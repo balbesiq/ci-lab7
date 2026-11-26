@@ -1,0 +1,10 @@
+{
+  "name": "ci-lab7",
+  "version": "1.0.0",
+  "description": "Мікропроєкт для лабораторної №7: Continuous Integration",
+  "main": "src/calc.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
